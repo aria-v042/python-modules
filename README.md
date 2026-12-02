@@ -36,6 +36,8 @@ Python Modules from [42](https://42.fr/)'s curriculum.
 
 [Python documentation >> sys >> sys.argv](https://docs.python.org/3/library/sys.html#sys.argv)
 
+#### Lists
+
 [Python documentation >> Introduction >> Lists](https://docs.python.org/3/tutorial/introduction.html#lists)
 
 [Python documentation >> Built-in Types >> Lists](https://docs.python.org/3/builtins/stdtypes.html#typesseq-list)
@@ -88,3 +90,9 @@ my_sliced_list[0] = 0   # Re-assign value of index 0
 my_sliced_list # [0, 4, 2] --> only changed the copy
 my_list # [6, 4, 2] --> original list keeps original values
 ```
+
+#### Tuples
+
+[Python documentation > Data Structures > Tuples and Sequences](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences)
+
+[Python documentation > Built-in Types > Tuples](https://docs.python.org/3/builtins/stdtypes.html#tuple)
