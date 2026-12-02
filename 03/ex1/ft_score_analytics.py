@@ -9,9 +9,9 @@ def parse_input(argv: list[str]) -> list[int]:
     # TODO
     for arg in argv[1:]:
         try:
-            scores[i] = int(arg)
-        except ValueError as e:
-            print(f"Invalid parameter: '{e}'")
+            scores.append(int(arg))
+        except ValueError:
+            print(f"Invalid parameter: '{arg}'")
         else:
             i += 1
 
@@ -21,22 +21,16 @@ def parse_input(argv: list[str]) -> list[int]:
 def main() -> int:
     print("=== Player Score Analytics ===")
 
-    # av = sys.argv
-    # ac = len(av)
-    # if (ac < 2):
-    #     print("No scores provided. Usage: python3 ft_score_analytics.py "
-    #           "<score1> <score2> ...")
-    #     return 0
-    #
     scores: list[int] = parse_input(sys.argv)
     if (len(scores) == 0):
         print("No scores provided. Usage: python3 ft_score_analytics.py "
               "<score1> <score2> ...")
-        return 0
+        return 1
 
     print("Scores processed:", scores)
     print("Total players:", len(scores))
     print("Total score:", sum(scores))
+    print("Average score:", sum(scores) / len(scores))
     print("High score:", max(scores))
     print("Low score:", min(scores))
     print("Score range:", max(scores) - min(scores))
