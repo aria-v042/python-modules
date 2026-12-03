@@ -5,33 +5,59 @@ import math
 
 def get_player_pos() -> tuple[float, float, float]:
     while True:
-        user_input: str = input("Enter new coordinates as floats in "
-                                "format 'x,y,z': ")
-        try:
-            x, y, z = user_input.split(",")
-        except Exception:
+        user_input = input(
+            "Enter new coordinates as floats in format 'x,y,z': "
+        )
+
+        # Split user input into 3 values
+        input_xyz = user_input.split(",")
+        if len(input_xyz) != 3:
             print("Invalid syntax")
             continue
 
-        coordinates = []
+        # Convert each coordinate to float
+        xyz: list[float] = []
         try:
-            for value in x, y, z:
-                coordinates.append(float(value))
+            for value in input_xyz:
+                xyz.append(float(value))
         except ValueError as e:
             print(f"Error on parameter '{value}': {e}")
             continue
-        else:
-            # Return coordinates as a tuple
-            return (coordinates[0], coordinates[1], coordinates[2])
+
+        # Return coordinates as a tuple
+        x, y, z = xyz
+        return (x, y, z)
+
+
+def get_distance(pos1: tuple[float, float, float],
+                 pos2: tuple[float, float, float]) -> float:
+    distance: float = math.sqrt(
+        (pos2[0]-pos1[0])**2
+        + (pos2[1]-pos1[1])**2
+        + (pos2[2]-pos1[2])**2
+    )
+    return round(distance, 4)
 
 
 def main() -> int:
     print("=== Game Coordinate System ===")
 
-    print("\nGet a first set of coordinates")
-    first_tuple = get_player_pos()
-    print(f"Got a first tuple: {first_tuple}")
-    #todo
+    center = (0.0, 0.0, 0.0)
+    try:
+        print("\nGet a first set of coordinates")
+        pos1 = get_player_pos()
+        print(f"Got a first tuple: {pos1}")
+        print(f"It includes: X={pos1[0]}, Y={pos1[1]}, Z={pos1[2]}")
+        print(f"Distance to center: {get_distance(center, pos1)}")
+
+        print("\nGet a second set of coordinates")
+        pos2 = get_player_pos()
+        print("Distance between the 2 sets of coordinates:",
+              f"{get_distance(pos1, pos2)}")
+    except (EOFError, KeyboardInterrupt):
+        print("\nProgram interrupted. Exiting...")
+        return 1
+
     return 0
 
 
