@@ -10,22 +10,22 @@ def get_player_pos() -> tuple[float, float, float]:
         )
 
         # Split user input into 3 values
-        input_xyz = user_input.split(",")
-        if len(input_xyz) != 3:
+        input_coordinates = user_input.split(",")
+        if len(input_coordinates) != 3:
             print("Invalid syntax")
             continue
 
         # Convert each coordinate to float
-        xyz: list[float] = []
+        coordinates: list[float] = []
         try:
-            for value in input_xyz:
-                xyz.append(float(value))
+            for value in input_coordinates:
+                coordinates.append(float(value))
         except ValueError as e:
             print(f"Error on parameter '{value}': {e}")
             continue
 
         # Return coordinates as a tuple
-        x, y, z = xyz
+        x, y, z = coordinates
         return (x, y, z)
 
 
