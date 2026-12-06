@@ -4,6 +4,10 @@
 
 Python Modules from [42](https://42.fr/)'s curriculum.
 
+#### Index
+1. [Useful Resources](#Useful-Resources)
+2. [Checklist](#Checklist)
+
 ## Useful Resources
 
 ### Style guides
@@ -96,3 +100,48 @@ my_list # [6, 4, 2] --> original list keeps original values
 [Python documentation > Data Structures > Tuples and Sequences](https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences)
 
 [Python documentation > Built-in Types > Tuples](https://docs.python.org/3/builtins/stdtypes.html#tuple)
+
+
+---
+## Checklist
+
+- [x] Python Module 00
+- [x] Python Module 01
+- [x] Python Module 02
+- [ ] Python Module 03
+    - [x] ex0
+    - [x] ex1
+    - [x] ex2
+    - [ ] ex3
+    - [ ] ex4
+    - [ ] ex5
+    - [ ] ex6
+- [ ] Python Module 04
+    - [ ] ex0
+    - [ ] ex1
+    - [ ] ex2
+    - [ ] ex3
+- [ ] Python Module 05 bis
+    - [ ] ex0
+    - [ ] ex1
+    - [ ] ex2
+    - [ ] ex3
+    - [ ] ex4
+- [ ] Python Module 06 bis
+    - [ ] ex0
+    - [ ] ex1
+    - [ ] ex2
+    - [ ] ex3
+    - [ ] ex4
+- [ ] Python Module 09
+    - [ ] ex0
+    - [ ] ex1
+    - [ ] ex2
+
+Optional:
+- [ ] Python Module 10
+    - [ ] ex0
+    - [ ] ex1
+    - [ ] ex2
+    - [ ] ex3
+    - [ ] ex4
