@@ -124,6 +124,11 @@ my_list # [6, 4, 2] --> original list keeps original values
 
 [Python documentation > Built-in Types > Tuples](https://docs.python.org/3/builtins/stdtypes.html#tuple)
 
+#### Python Sets
+
+[Python documentation > Data Structures > Sets](https://docs.python.org/3/tutorial/datastructures.html#sets)
+
+[Python documentation > Built-in Types > Sets](https://docs.python.org/3/builtins/stdtypes.html#set)
 
 ---
 ## Checklist
@@ -135,7 +140,7 @@ my_list # [6, 4, 2] --> original list keeps original values
     - [x] ex0
     - [x] ex1
     - [x] ex2
-    - [ ] ex3
+    - [ ] ex3 #wip
     - [ ] ex4
     - [ ] ex5
     - [ ] ex6
