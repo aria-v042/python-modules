@@ -41,9 +41,10 @@ def main() -> int:
     players = [
         "David", "Lucy",
         "Rebecca", "Kiwi",
-        # "Adam Smasher", "Maine", 
     ]
-    player_data = [(p, gen_player_achievements()) for p in players]
+    player_data: list[tuple[str, set[str]]] = [
+            (p, gen_player_achievements()) for p in players
+    ]
 
     # Display each player's achievements
     print("\n~~~ Player Achievements ~~~\n")
@@ -59,7 +60,7 @@ def main() -> int:
 
     # Display common achievements
     print("\n~~~ Common Achievements ~~~\n")
-    common = set(acquired)
+    common: set[str] = acquired
     for _, achievements in player_data:
         common = common.intersection(achievements)
     print(f"Common achievements: {common}\n")
@@ -67,7 +68,7 @@ def main() -> int:
     # Display unique achievements per player
     print("\n~~~ Unique Achievements ~~~\n")
     for player, achievements in player_data:
-        unique = set(achievements)
+        unique: set[str] = achievements
         for p_cmp, a_cmp, in player_data:
             if p_cmp != player:
                 unique = unique.difference(a_cmp)
@@ -76,7 +77,7 @@ def main() -> int:
     # Display missing achievements per player
     print("\n~~~ Missing Achievements ~~~\n")
     for player, achievements in player_data:
-        missing = ACHIEVEMENTS.difference(achievements)
+        missing: set[str] = ACHIEVEMENTS.difference(achievements)
         print(f"{player} is missing: {missing}\n")
 
     return 0
