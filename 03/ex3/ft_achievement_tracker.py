@@ -3,43 +3,35 @@
 import random
 
 # Disco Elysium achievement sample
-ACHIEVEMENTS = {
+ACHIEVEMENTS: set[str] = {
         "Avowed Inframaterialist",
-        "Baddest Brow in Town",
         "Baddest Hustler In The Neoliberal Hood",
         "Biggest Communism Builder",
-        # "Cause a Shitstorm",
+        "Cause a Shitstorm",
         "Committee of la Responsabilité",
         "Enemy Of The Physical Realm",
+        "Expert Advanced Remote Viewer",
         "Gluten-Free Topping Pie",
-        "Goodest Of The Good Cops",
-        # "Hyperstellar Law Official",
+        "Hyperstellar Law Official",
         "Il Coppo Del'Arte!",
-        # "Leopard Mindset",
-        "Literally The Sorriest Cop On Earth",
         "Looks Like Progress",
-        # "Massive Torque Dork",
         "Networthy Individual",
-        # "Old Flame",
+        "Old Flame",
         "Palerunner",
-        # "Priceless Facade",
-        # "Real Musor",
         "Spectres of Hope",
         "The Figurines Won't Win Her Back",
-        # "The Icebreaker",
-        # "The Opener Of The Eighth Seal",
+        "The Icebreaker",
+        "The Lawbringer",
         "The World's Most Laughable Centrist",
         "Truly Rabid \"Traditionalist\"",
-        # "True Detective",
-        # "Wheel of Pleasure and Light",
 }
+ACHIEVEMENT_LIST = list(ACHIEVEMENTS)
 
 
 def gen_player_achievements() -> set[str]:
-    player_achievement_count = random.randint(0, len(ACHIEVEMENTS))
-    player_achievements = set(random.sample(ACHIEVEMENTS,
+    player_achievement_count = random.randint(1, len(ACHIEVEMENT_LIST) - 1)
+    player_achievements = set(random.sample(ACHIEVEMENT_LIST,
                                             player_achievement_count))
-
     return player_achievements
 
 
@@ -49,12 +41,12 @@ def main() -> int:
     players = [
         "David", "Lucy",
         "Rebecca", "Kiwi",
-        # "Maine",
+        # "Adam Smasher", "Maine", 
     ]
     player_data = [(p, gen_player_achievements()) for p in players]
 
     # Display each player's achievements
-    print("~~~ Player Achievements ~~~\n")
+    print("\n~~~ Player Achievements ~~~\n")
     for player, achievements in player_data:
         print(f"{player}: {achievements}\n")
 
