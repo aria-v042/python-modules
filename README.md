@@ -130,6 +130,12 @@ my_list # [6, 4, 2] --> original list keeps original values
 
 [Python documentation > Built-in Types > Sets](https://docs.python.org/3/builtins/stdtypes.html#set)
 
+#### Python Dictionaries
+
+[Python documentation > Data Structures > Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+
+[Python documentation > Built-in Types > Mapping types - dict](https://docs.python.org/3/builtins/stdtypes.html#typesmapping)
+
 ---
 ## Checklist
 
@@ -140,7 +146,7 @@ my_list # [6, 4, 2] --> original list keeps original values
     - [x] ex0
     - [x] ex1
     - [x] ex2
-    - [ ] ex3 #wip
+    - [x] ex3
     - [ ] ex4
     - [ ] ex5
     - [ ] ex6
