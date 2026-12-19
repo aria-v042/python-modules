@@ -5,24 +5,24 @@ import sys
 
 def main() -> int:
     print("=== Command Quest ===")
-    av = sys.argv
-    ac = len(av)
 
     # Display program name
-    print(f"Program name: {av[0]}")
+    argv = sys.argv
+    print(f"Program name: {argv[0]}")
 
     # Display arguments received
-    if (ac > 1):
-        print(f"Arguments received: {ac - 1}")
-        i = 0
-        for arg in av[1:]:
+    argc = len(argv)
+    if (argc > 1):
+        print(f"Arguments received: {argc - 1}")
+        i = 1
+        while i < argc:
+            print(f"Argument {i}: {argv[i]}")
             i += 1
-            print(f"Argument {i}: {arg}")
     else:
         print("No arguments provided!")
 
     # Display total arguments
-    print(f"Total arguments: {ac}")
+    print(f"Total arguments: {argc}")
     return 0
 
 
