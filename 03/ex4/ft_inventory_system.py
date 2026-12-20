@@ -35,7 +35,8 @@ def main() -> int:
     print("=== Inventory System Analysis ===")
 
     # Parse command-line parameters and get inventory
-    inventory: dict[str, int] = parse_args(sys.argv)
+    inventory: dict[str, int] = parse_inventory(sys.argv[1:])
+    print()
 
     # Display inventory
     print(f"Got inventory: {inventory}")
@@ -43,17 +44,18 @@ def main() -> int:
     if len(inventory) > 0:
         # Item list
         item_list: list[str] = list(inventory)
-        print(f"Item list: {item_list}")
+        print(f"\nItem list: {item_list}")
 
         # Total item quantity
         total_quantity = sum(inventory.values())
         print(f"Total quantity of the {len(inventory)} item(s):"
-              f" {total_quantity}")
+              f" {total_quantity}\n")
 
         # Quantity percentage of each item
         for item in inventory:
             qty_percent = round((inventory[item] / total_quantity * 100), 1)
-            print(f"Item {item} represents {qty_percent}%")
+            print(f"Item '{item}' represents {qty_percent}%")
+        print()
 
         # Most and least abundant item
         most = item_list[0]
@@ -63,8 +65,9 @@ def main() -> int:
                 most = item
             if inventory[item] < inventory[least]:
                 least = item
-        print(f"Item most abundant: {most} with quantity {inventory[most]}")
-        print(f"Item least abundant: {least} with quantity {inventory[least]}")
+        print(f"Item most abundant: {most} (x{inventory[most]})")
+        print(f"Item least abundant: {least} (x{inventory[least]})")
+        print()
 
     # New item
     inventory.update({"magic item": 1})
