@@ -3,13 +3,13 @@
 import sys
 
 
-def parse_args(argv: list[str]) -> dict[str, int]:
+def parse_inventory(args: list[str]) -> dict[str, int]:
     inventory: dict[str, int] = {}
-    for arg in argv[1:]:
+    for a in args:
         # Get key-value pair, validate input syntax
-        key_value_pair = arg.split(":")
+        key_value_pair = a.split(":")
         if len(key_value_pair) != 2:
-            print(f"Error - invalid parameter '{arg}'")
+            print(f"Error - invalid parameter '{a}'")
             continue
 
         # Get item name
