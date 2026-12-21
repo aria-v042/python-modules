@@ -3,25 +3,20 @@
 import sys
 
 
-def parse_input(argv: list[str]) -> list[int]:
-    scores: list[int] = list()
-    i: int = 0
-    # TODO
+def parse_scores(argv: list[str]) -> list[int]:
+    scores: list[int] = []
     for arg in argv[1:]:
         try:
-            scores.append(int(arg))
+            scores += [int(arg)]
         except ValueError:
             print(f"Invalid parameter: '{arg}'")
-        else:
-            i += 1
-
     return scores
 
 
 def main() -> int:
     print("=== Player Score Analytics ===")
 
-    scores: list[int] = parse_input(sys.argv)
+    scores: list[int] = parse_scores(sys.argv)
     if (len(scores) == 0):
         print("No scores provided. Usage: python3 ft_score_analytics.py "
               "<score1> <score2> ...")
