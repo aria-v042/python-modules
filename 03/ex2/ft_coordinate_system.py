@@ -5,6 +5,7 @@ import math
 
 def get_player_pos() -> tuple[float, float, float]:
     while True:
+        # Ask user for input
         user_input = input(
             "Enter new coordinates as floats in format 'x,y,z': "
         )
@@ -44,16 +45,20 @@ def main() -> int:
 
     center = (0.0, 0.0, 0.0)
     try:
-        print("\nGet a first set of coordinates")
+        # First set, distance to center
+        print("\n~~~ 1st set of coordinates ~~~")
         pos1 = get_player_pos()
-        print(f"Got a first tuple: {pos1}")
-        print(f"It includes: X={pos1[0]}, Y={pos1[1]}, Z={pos1[2]}")
-        print(f"Distance to center: {get_distance(center, pos1)}")
+        print(f"><> Got a first tuple: {pos1}")
+        print(f"><> It includes: X={pos1[0]}, Y={pos1[1]}, Z={pos1[2]}")
+        print(f"><> Distance to center: {get_distance(center, pos1)}")
 
-        print("\nGet a second set of coordinates")
+        # Second set, distance between sets
+        print("\n~~~ 2nd set of coordinates ~~~")
         pos2 = get_player_pos()
-        print("Distance between the 2 sets of coordinates:",
+        print("><> Distance between the 2 sets of coordinates:",
               f"{get_distance(pos1, pos2)}")
+
+    # Handle user interruption
     except (EOFError, KeyboardInterrupt):
         print("\nProgram interrupted. Exiting...")
         return 1
