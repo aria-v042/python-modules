@@ -22,14 +22,16 @@ def main() -> int:
               "<score1> <score2> ...")
         return 1
 
-    print("Scores processed:", scores)
+    print("\nSCORES PROCESSED")
+    print(scores)
+    print("\n~~~~~~~~~~ ANALYTICS ~~~~~~~~~")
     print("Total players:", len(scores))
     print("Total score:", sum(scores))
     print("Average score:", sum(scores) / len(scores))
     print("High score:", max(scores))
     print("Low score:", min(scores))
     print("Score range:", max(scores) - min(scores))
-
+    print("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~")
     return 0
 
 
