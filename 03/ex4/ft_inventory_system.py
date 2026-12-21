@@ -9,7 +9,7 @@ def parse_inventory(args: list[str]) -> dict[str, int]:
         # Get key-value pair, validate input syntax
         key_value_pair = a.split(":")
         if len(key_value_pair) != 2:
-            print(f"Error - invalid parameter '{a}'")
+            print(f"WARNING: Invalid parameter '{a}'")
             continue
 
         # Get item name
@@ -19,12 +19,12 @@ def parse_inventory(args: list[str]) -> dict[str, int]:
         try:
             quantity: int = int(key_value_pair[1])
         except ValueError as e:
-            print(f"Quantity error for '{item_name}': {e}")
+            print(f"WARNING: Quantity error for '{item_name}': {e}")
             continue
 
         # Add item to inventory, validate non-redundant item
         if item_name in inventory:
-            print(f"Redundant item '{item_name}' - discarding")
+            print(f"WARNING: Redundant item '{item_name}' - discarding")
         else:
             inventory[item_name] = quantity
 
