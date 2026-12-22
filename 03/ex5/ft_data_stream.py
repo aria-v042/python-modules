@@ -4,29 +4,30 @@ import typing
 import random
 
 PLAYERS: list[str] = [
-    "1R-ONC-LAD", "Adam", "Avida", "B@d", "Becca", "Capri",
-    "David", "Doc", "Dorio", "Evie", "Falco", "Faraday",
-    "Gloria", "Hanako", "Isis", "Jackie", "Johnny", "Kiwi",
-    "Lucy", "Maine", "Mike", "Nini", "Output", "Panam",
-    "Pilar", "Rebecca", "Roman", "Sasha", "Solomon", "Talia",
-    "T-Bug", "Ulyanov", "V", "Wakako", "Weak", "Xochi",
-    "Yuri", "Ziggy",
+    "1R-ONC-LAD", "Adam", "Avida", "B@d", "Becca", "Capri", "David",
+    "Doc", "Dorio", "Evie", "Falco", "Faraday", "Gloria", "Hanako",
+    "Isis", "Jackie", "Johnny", "Kiwi", "Lucy", "Maine", "Mike",
+    "Nini", "Output", "Panam", "Pilar", "Rebecca", "Roman", "Saburo",
+    "Sasha", "Solomon", "Talia", "Tanaka", "T-Bug", "Ulyanov", "V",
+    "Wakako", "Weak", "Xochi", "Yuri", "Ziggy",
 ]
 
 ACTIONS: list[str] = [
-    "doing biz with an info bro", "viewing a braindance",
-    "scrolling a BD", "chippin in", "chipping eddies for combat drugs",
-    "chopping a credchip", "chunking some kibble",
+    "doing biz with an info bro", "viewing a braindance", "chippin in",
+    "scrolling a BD", "spending eddies on combat drugs",
+    "chopping a credchip", "chunking some kibble", "outrunning badges",
     "experiencing cyberpsychosis", "enjoying some downtime",
     "implanting chrome", "flatlining corpos", "flicking a shady XBD",
     "ghosting off", "chillin with edgerunners", "kleppin datashards",
-    "zeroing badges", "closing a contract",
+    "zeroing badges", "closing a contract", "flatlining badges",
     "providing COMINT for a solo", "dying of the measles",
     "running IAs with a team", "exchanging info on a BBS",
     "dodging daemons on the Net", "deep diving into the Net",
     "dwelling on the Net", "logging out to the meatspace",
     "outmanouvering ICE", "doing what netrunners do",
     "escaping from R.A.B.I.D.S.", "netrunning the Old NET",
+    "clashing with Maelstrom", "zeroing some Tyger Claws",
+    "raiding a Militech armory", "climbing to the top of Arasaka Tower",
 ]
 
 
@@ -70,6 +71,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     main()
-
-# 1) generator that picks random name and a random action and yields a tuple
-# 2) loop 1000 times and display each event
